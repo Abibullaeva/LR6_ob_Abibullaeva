@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "vPQ6YLd69HjqacrpDnOvb"
+uri = "file://output.png"
+type = "image"
+title = "Matplotlib Demo Charts"
